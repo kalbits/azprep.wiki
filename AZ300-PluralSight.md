@@ -1,12 +1,12 @@
 # How to prepare for the Microsoft Exam AZ-300 with PluralSight courses
 
-Say that you have access to the [PluralSight learning Website](http://www.pluralsight.com). You can use this handy reference to map each exam objective to a PluralSight course.
+Use this handy guide to prepare for the [Microsoft AZ-300 exam:](https://www.microsoft.com/en-us/learning/exam-az-300.aspx) Microsoft Azure Architect Technologies with [PluralSight courses](http://www.pluralsight.com). This article maps each exam objective to a PluralSight course.
 
-High-level Objectives:
-1. Deploy and Configure Infrastructure (20-25%) 
-2. Implement Workloads and Security (20-25%)
-3. Create and Deploy Apps (5-10%) 
-4. Develop for the Cloud (20-25%) 
+The exam is divided in the following four high-level objectives:
+1. [Deploy and Configure Infrastructure](#deploy-and-configure-infrastructure) (20-25%) 
+2. [Implement Workloads and Security](#analyze-resource-utilization-and-consumption) (20-25%)
+3. [Create and Deploy Apps](#create-and-deploy-apps) (5-10%) 
+4. [Develop for the Cloud](#develop-for-the-cloud) (20-25%) 
 
 
 
