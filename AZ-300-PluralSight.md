@@ -1,0 +1,54 @@
+# How to prepare for the Microsoft Exam AZ-300 with PluralSight courses
+
+Say that you have access to the [PluralSight learning Website](http://www.pluralsight.com). You can use this handy reference to map each exam objective to a PluralSight course.
+
+High-level Objectives:
+1. Deploy and Configure Infrastructure (20-25%) 
+2. Implement Workloads and Security (20-25%)
+3. Create and Deploy Apps (5-10%) 
+4. Develop for the Cloud (20-25%) 
+
+
+
+## Deploy and Configure Infrastructure
+This objective carries a weight of 20-25% and is divided in the following eight sub-objectives.
+
+### Analyze resource utilization and consumption
+May include but not limited to: Configure diagnostic settings on resources; create baseline for resources; create and rest alerts; analyze alerts across subscription; analyze metrics across subscription; create action groups; monitor for unused resources; monitor spend; report on spend; utilize Log Search query functions; view alerts in Log Analytics
+
+### Create and configure storage accounts
+May include but not limited to: Configure network access to the storage account; create and configure storage account; generate shared access signature; install and use Azure Storage Explorer; manage access keys; monitor activity log by using Log Analytics; implement Azure storage replication
+Create and configure a Virtual Machine (VM) for Windows and Linux
+May include but not limited to: Configure high availability; configure monitoring, networking, storage, and virtual machine size; deploy and configure scale sets
+
+### Automate deployment of Virtual Machines (VMs)
+May include but not limited to: Modify Azure Resource Manager (ARM) template; configure location of new VMs; configure VHD template; deploy from template; save a deployment as an ARM template; deploy Windows and Linux VMs
+
+### Create connectivity between virtual networks
+May include but not limited to: Create and configure VNET peering; create and configure VNET to VNET; verify virtual network connectivity; create virtual network gateway
+Implement and manage virtual networking
+May include but not limited to: Configure private and public IP addresses, network routes, network interface, subnets, and virtual network
+
+### Manage Azure Active Directory (AD)
+May include but not limited to: Add custom domains; configure Azure AD Identity Protection, Azure AD Join, and Enterprise State Roaming; configure self-service password reset; implement conditional access policies; manage multiple directories; perform an access review
+
+### Implement and manage hybrid identities
+May include but not limited to: Install and configure Azure AD Connect; configure federation and single sign-on; manage Azure AD Connect; manage password sync and writeback
+
+
+## Implement Workloads and Security
+This objective carries a weight of 20-25% and is divided in the following sub-objectives.
+
+## Create and Deploy Apps 
+This objective carries a weight of 5-10% and is divided in the following sub-objectives.
+
+## Implement Authentication and Secure Data
+This objective carries a weight of 5-10% and is divided in the following sub-objectives.
+
+## Develop for the Cloud 
+This objective carries a weight of 20-25% and is divided in the following eight sub-objectives.
+
+
+
+
+
