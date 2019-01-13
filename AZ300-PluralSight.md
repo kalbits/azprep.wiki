@@ -27,34 +27,30 @@ PluralSight course: [Deploying a Virtual Machine in Microsoft Azure](https://app
 `May include but not limited to: Configure high availability; configure monitoring, networking, storage, and virtual machine size; deploy and configure scale sets`
 
 ### Automate deployment of Virtual Machines (VMs)
+PluralSight course: [Deploying Multiple Virtual Machines in Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-deploying-multiple-virtual-machines) (1h, 20m)   
 
-Automate deployment of Virtual Machines (VMs) 
-https://app.pluralsight.com/library/courses/microsoft-azure-deploying-multiple-virtual-machines   
-
-May include but not limited to: Modify Azure Resource Manager (ARM) template; configure location of new VMs; configure VHD template; deploy from template; save a deployment as an ARM template; deploy Windows and Linux VMs
+`May include but not limited to: Modify Azure Resource Manager (ARM) template; configure location of new VMs; configure VHD template; deploy from template; save a deployment as an ARM template; deploy Windows and Linux VMs`
 
 ### Create connectivity between virtual networks
-Create connectivity between virtual networks 
-https://app.pluralsight.com/library/courses/microsoft-azure-connecting-virtual-networks  
+PluralSight course: [Connecting Microsoft Azure Virtual Networks](https://app.pluralsight.com/library/courses/microsoft-azure-connecting-virtual-networks) (1h 2m)
 
-Implement and manage virtual networking 
-https://app.pluralsight.com/library/courses/microsoft-azure-implement-manage-virtual-networks 
+`May include but not limited to: Create and configure VNET peering; create and configure VNET to VNET; verify virtual network connectivity; create virtual network gateway`
 
-May include but not limited to: Create and configure VNET peering; create and configure VNET to VNET; verify virtual network connectivity; create virtual network gateway
-Implement and manage virtual networking
-May include but not limited to: Configure private and public IP addresses, network routes, network interface, subnets, and virtual network
 
-### Manage Azure Active Directory (AD)
-Manage Azure Active Directory (AD) 
-https://app.pluralsight.com/library/courses/microsoft-azure-active-directory-managing-identities  
+### Implement and manage virtual networking 
+PluralSight course: [Connecting Microsoft Azure Virtual Networks](https://app.pluralsight.com/library/courses/microsoft-azure-connecting-virtual-networks) (1h 2m)
 
-May include but not limited to: Add custom domains; configure Azure AD Identity Protection, Azure AD Join, and Enterprise State Roaming; configure self-service password reset; implement conditional access policies; manage multiple directories; perform an access review
+`May include but not limited to: Configure private and public IP addresses, network routes, network interface, subnets, and virtual network`
+
+### Manage Azure Active Directory (AD) 
+PluralSight course: [Managing Identities in Microsoft Azure Active Directory](https://app.pluralsight.com/library/courses/microsoft-azure-active-directory-managing-identities) (2h 7m)  
+
+`May include but not limited to: Add custom domains; configure Azure AD Identity Protection, Azure AD Join, and Enterprise State Roaming; configure self-service password reset; implement conditional access policies; manage multiple directories; perform an access review`
 
 ### Implement and manage hybrid identities
-Implement and manage hybrid identities 
-https://app.pluralsight.com/library/courses/microsoft-hybrid-identity-overview 
+PluralSight course: [Microsoft Hybrid Identity - Overview](https://app.pluralsight.com/library/courses/microsoft-hybrid-identity-overview) (2h 56m)
 
-May include but not limited to: Install and configure Azure AD Connect; configure federation and single sign-on; manage Azure AD Connect; manage password sync and writeback
+`May include but not limited to: Install and configure Azure AD Connect; configure federation and single sign-on; manage Azure AD Connect; manage password sync and writeback`
 
 
 ## Implement Workloads and Security
