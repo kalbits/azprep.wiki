@@ -4,9 +4,10 @@ Use this handy guide to prepare for the [Microsoft AZ-300 exam:](https://www.mic
 
 The exam is divided in the following four high-level domains:
 1. [Deploy and Configure Infrastructure](#deploy-and-configure-infrastructure) (20-25%) 
-2. [Implement Workloads and Security](#analyze-resource-utilization-and-consumption) (20-25%)
+2. [Implement Workloads and Security](#implement-workloads-and-security) (20-25%)
 3. [Create and Deploy Apps](#create-and-deploy-apps) (5-10%) 
-4. [Develop for the Cloud](#develop-for-the-cloud) (20-25%) 
+4. [Implement Authentication and Secure Data](#implement-authentication-and-secure-data) (5-10%) 
+5. [Develop for the Cloud](#develop-for-the-cloud) (20-25%) 
 
 ## Deploy and Configure Infrastructure
 This objective carries a weight of 20-25% and is divided in the following eight sub-objectives.
@@ -26,16 +27,38 @@ This objective carries a weight of 20-25% and is divided in the following eight 
 ## Implement Workloads and Security
 This objective carries a weight of 20-25% and is divided in the following sub-objectives.
 
+| Id | Exam Objective| PluralSight Course | Course length |
+|--| ----------- | ----------- |---------------|
+|2.1|Migrate servers to Azure|https://app.pluralsight.com/library/courses/microsoft-azure-migrating-physical-virtual-servers|1|
+|2.2|Configure serverless computing|https://app.pluralsight.com/library/courses/microsoft-azure-serverless-computing-configuring|1|
+|2.3|Implement application load balancing|https://app.pluralsight.com/library/courses/microsoft-azure-network-load-balancing-managing|1|
+|2.4|Integrate on premises network with Azure virtual network|https://app.pluralsight.com/library/courses/microsoft-azure-on-premises-networks-virtual-networks-connecting|1|
+|2.5|Manage role-based access control (RBAC)|https://app.pluralsight.com/library/courses/microsoft-azure-role-based-access-control-managing|1|
+|2.6|Implement Multi-Factor Authentication (MFA)|https://app.pluralsight.com/library/courses/azure-multi-factor-authentication-implementing-managing|1| 
+
+
 ## Create and Deploy Apps 
 This objective carries a weight of 5-10% and is divided in the following sub-objectives.
+
+|Id |Exam Objective| PluralSight Course | Course length |
+|--| ----------- | ----------- |---------------|
+|3.1|Create web apps by using PaaS|https://app.pluralsight.com/library/courses/microsoft-azure-implement-web-mobile-services |1|
+|3.2|Design and develop apps that run in containers|https://app.pluralsight.com/library/courses/microsoft-azure-containers-deploying-managing |1|
 
 ## Implement Authentication and Secure Data
 This objective carries a weight of 5-10% and is divided in the following sub-objectives.
 
+|Id |Exam Objective| PluralSight Course | Course length |
+|--| ----------- | ----------- |---------------|
+|4.1|Implement authentication|https://app.pluralsight.com/library/courses/microsoft-azure-authentication-scenarios-developers|1| 
+|4.2|Implement secure data solutions|https://app.pluralsight.com/library/courses/microsoft-azure-data-securing|1| 
+
+
 ## Develop for the Cloud 
 This objective carries a weight of 20-25% and is divided in the following eight sub-objectives.
 
-
-
-
+|Id |Exam Objective| PluralSight Course | Course length |
+|--| ----------- | ----------- |---------------|
+|5.1|Configure a message-based integration architecture|https://app.pluralsight.com/library/courses/microsoft-azure-appropriate-integration-solution-identifying|1|
+|5.2|Develop for autoscaling|https://app.pluralsight.com/library/courses/microsoft-azure-autoscaling-developing|1h 44m|
 
