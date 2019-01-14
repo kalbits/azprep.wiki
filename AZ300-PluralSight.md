@@ -1,6 +1,6 @@
 # How to prepare for the Microsoft Exam AZ-300 with PluralSight courses
 
-Use this handy guide to prepare for the [Microsoft AZ-300 exam:](https://www.microsoft.com/en-us/learning/exam-az-300.aspx) Microsoft Azure Architect Technologies with [PluralSight courses](http://www.pluralsight.com). This article maps each exam objective to a PluralSight course.
+Use this handy guide to prepare for the [Microsoft AZ-300 exam:](https://www.microsoft.com/en-us/learning/exam-az-300.aspx) Microsoft Azure Architect Technologies with [PluralSight courses](http://www.pluralsight.com). This article maps each exam objective to a PluralSight course. It will take you about **50 hours** to go through all these courses.
 
 The exam is divided in the following four high-level domains:
 1. [Deploy and Configure Infrastructure](#deploy-and-configure-infrastructure) (20-25%) 
