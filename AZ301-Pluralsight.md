@@ -1,6 +1,6 @@
-# How to prepare for the Microsoft Exam AZ-301 with PluralSight courses
+# How to prepare for the Microsoft Exam AZ-301 with Pluralsight courses
 
-Use this handy guide to prepare for the [Microsoft AZ-301 exam: Microsoft Azure Architect Design](https://www.microsoft.com/en-us/learning/exam-az-301.aspx) with [PluralSight courses](http://www.pluralsight.com). This article maps each exam objective to a PluralSight course. It will take you about **52 hours** to go through all these courses.
+Use this handy guide to prepare for the [Microsoft AZ-301 exam: Microsoft Azure Architect Design](https://www.microsoft.com/en-us/learning/exam-az-301.aspx) with [Pluralsight courses](http://www.pluralsight.com). This article maps each exam objective to a Pluralsight course. It will take you about **52 hours** to go through all these courses.
 
 The exam is divided in the following high-level domains:
 1. [Determine Workload Requirements](#determine-workload-requirements) (10-15%) 
@@ -37,7 +37,7 @@ This domain carries a weight of 20-25% and is divided in the following objective
 ## 3. Design a Data Platform Solution
 This domain carries a weight of 15-20% and is divided in the following objectives. It will take you about **5 hours** to go through these courses. 
 
-|Id |Exam Objective| PluralSight Course | Course length |
+|Id |Exam Objective| Pluralsight Course | Course length |
 |--| ----------- | ----------- |---------------|
 |3.1|Design a Data Management Strategy |[Design a Data Management Strategy for Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-data-management-strategy-design)|1h 36m|
 |3.2|Design a Data Protection Strategy |[Design a Data Protection Strategy with Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-data-protection-strategy-design)|1h 32m |
@@ -48,7 +48,7 @@ This domain carries a weight of 15-20% and is divided in the following objective
 ## 4. Design a Business Continuity Strategy
 This domain carries a weight of 15-20% and is divided in the following objectives. It will take you about **7 hours** to go through these courses. 
 
-|Id |Exam Objective| PluralSight Course | Course length |
+|Id |Exam Objective| Pluralsight Course | Course length |
 |--| ----------- | ----------- |---------------|
 |4.1| Design a Site Recovery Strategy |[Designing a Site Recovery Strategy on Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-site-recovery-strategy-designing)|1h 57m|
 |4.2| Design for High Availability |[Designing for High Availability on Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-high-availability-designing)|2h 15m|
@@ -59,7 +59,7 @@ This domain carries a weight of 15-20% and is divided in the following objective
 ## 5. Design for Deployment, Migration, and Integration 
 This domain carries a weight of 10-15% and is divided in the following objectives. It will take you about **3 hours** to go through these courses. 
 
-|Id |Exam Objective| PluralSight Course | Course length |
+|Id |Exam Objective| Pluralsight Course | Course length |
 |--| ----------- | ----------- |---------------|
 |5.1|Design Deployments  |[Designing Deployments in Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-deployments-designing)|1h 25m|
 |5.2|Design Migrations  |[Designing Migrations for Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-migrations-designing)|1h 27m|
@@ -68,7 +68,7 @@ This domain carries a weight of 10-15% and is divided in the following objective
 ## 6. Design an Infrastructure Strategy 
 This domain carries a weight of 15-20% and is divided in the following objectives. It will take you about **12 hours** to go through these courses. 
 
-|Id |Exam Objective| PluralSight Course | Course length |
+|Id |Exam Objective| Pluralsight Course | Course length |
 |--| ----------- | ----------- |---------------|
 |6.1|Design a Storage Strategy  |[Design a Storage Strategy for Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-storage-strategy-design)|3h 16m|
 |6.2|Design a Compute Strategy  |[Design a Compute Strategy for Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-compute-strategy-design)|3h 40m|
