@@ -1,6 +1,6 @@
-# How to prepare for the Microsoft Exam AZ-300 with PluralSight courses
+# How to prepare for the Microsoft Exam AZ-300 with Pluralsight courses
 
-Use this handy guide to prepare for the [Microsoft AZ-300 exam: Microsoft Azure Architect Technologies](https://www.microsoft.com/en-us/learning/exam-az-300.aspx) with [PluralSight courses](http://www.pluralsight.com). This article maps each exam objective to a PluralSight course. It will take you about **50 hours** to go through all these courses.
+Use this handy guide to prepare for the [Microsoft AZ-300 exam: Microsoft Azure Architect Technologies](https://www.microsoft.com/en-us/learning/exam-az-300.aspx) with [Pluralsight courses](http://www.pluralsight.com). This article maps each exam objective to a Pluralsight course. It will take you about **50 hours** to go through all these courses.
 
 The exam is divided in the following four high-level domains:
 1. [Deploy and Configure Infrastructure](#deploy-and-configure-infrastructure) (20-25%) 
@@ -12,7 +12,7 @@ The exam is divided in the following four high-level domains:
 ## Deploy and Configure Infrastructure
 This domain carries a weight of 20-25% and is divided in the following objectives. It will take you about **16 hours** to go through these courses. 
 
-| Id | Exam Objective| PluralSight Course | Course length |
+| Id | Exam Objective| Pluralsight Course | Course length |
 |--| ----------- | ----------- |---------------|
 |1.1 |Analyze resource utilization and consumption| [Monitoring Microsoft Azure Resources and Workloads](https://app.pluralsight.com/library/courses/microsoft-azure-resources-workloads-monitoring)| 2h 7m|
 |1.2|Create and configure storage accounts| [Creating and Configuring Microsoft Azure Storage Accounts](https://app.pluralsight.com/library/courses/microsoft-azure-creating-configuring-storage-accounts)| 3h 20m|
@@ -27,7 +27,7 @@ This domain carries a weight of 20-25% and is divided in the following objective
 ## Implement Workloads and Security
 This domain carries a weight of 20-25% and is divided in the following objectives. It will take you about **14 hours** to go through these courses. 
 
-| Id | Exam Objective| PluralSight Course | Course length |
+| Id | Exam Objective| Pluralsight Course | Course length |
 |--| ----------- | ----------- |---------------|
 |2.1|Migrate servers to Azure|[Migrating Physical and Virtual Servers to Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-migrating-physical-virtual-servers)|1h 51m|
 |2.2|Configure serverless computing|[Configuring Serverless Computing in Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-serverless-computing-configuring)|2h 0m|
@@ -40,7 +40,7 @@ This domain carries a weight of 20-25% and is divided in the following objective
 ## Create and Deploy Apps 
 This domain carries a weight of 5-10% and is divided in the following objectives. It will take you about **10 hours** to go through these courses. 
 
-|Id |Exam Objective| PluralSight Course | Course length |
+|Id |Exam Objective| Pluralsight Course | Course length |
 |--| ----------- | ----------- |---------------|
 |3.1|Create web apps by using PaaS|[Implement Web and Mobile Services on Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-implement-web-mobile-services) |6h 30m|
 |3.2|Design and develop apps that run in containers|[Microsoft Azure Developer: Deploying and Managing Containers](https://app.pluralsight.com/library/courses/microsoft-azure-containers-deploying-managing) |3h 12m|
@@ -48,7 +48,7 @@ This domain carries a weight of 5-10% and is divided in the following objectives
 ## Implement Authentication and Secure Data
 This domain carries a weight of 5-10% and is divided in the following objectives. It will take you about **5 hours** to go through these courses. 
 
-|Id |Exam Objective| PluralSight Course | Course length |
+|Id |Exam Objective| Pluralsight Course | Course length |
 |--| ----------- | ----------- |---------------|
 |4.1|Implement authentication|[Microsoft Azure Authentication Scenarios for Developers](https://app.pluralsight.com/library/courses/microsoft-azure-authentication-scenarios-developers)|2h 52m| 
 |4.2|Implement secure data solutions|[Microsoft Azure Developer: Securing Data](https://app.pluralsight.com/library/courses/microsoft-azure-data-securing)|2h 8m| 
@@ -57,7 +57,7 @@ This domain carries a weight of 5-10% and is divided in the following objectives
 ## Develop for the Cloud 
 This domain carries a weight of 20-25% and is divided in the following objectives. It will take you about **4 hours** to go through these courses. 
 
-|Id |Exam Objective| PluralSight Course | Course length |
+|Id |Exam Objective| Pluralsight Course | Course length |
 |--| ----------- | ----------- |---------------|
 |5.1|Configure a message-based integration architecture|[Microsoft Azure Developer: Identifying an Appropriate Integration Solution](https://app.pluralsight.com/library/courses/microsoft-azure-appropriate-integration-solution-identifying)|1h 43m|
 |5.2|Develop for autoscaling|[Microsoft Azure Developer: Developing for Autoscaling](https://app.pluralsight.com/library/courses/microsoft-azure-autoscaling-developing)|1h 44m|
