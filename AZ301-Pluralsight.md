@@ -3,12 +3,12 @@
 Use this handy guide to prepare for the [Microsoft AZ-301 exam: Microsoft Azure Architect Design](https://www.microsoft.com/en-us/learning/exam-az-301.aspx) with [Pluralsight courses](http://www.pluralsight.com). This article maps each exam objective to a Pluralsight course. It will take you about **55 hours** to go through all these courses.
 
 The exam is divided in the following high-level domains:
-1. [Determine Workload Requirements](#determine-workload-requirements) (10-15%) 
-2. [Design for Identity and Security](#design-for-identity-and-security) (20-25%)
-3. [Design a Data Platform Solution](#design-a-data-platform-solution) (15-20%) 
-4. [Design a Business Continuity Strategy](#design-a-business-continuity-strategy) (15-20%) 
-5. [Design for Deployment, Migration, and Integration](#design-for-deployment-migration-and-integration) (10-15%)
-6. [Design an Infrastructure Strategy](#design-an-infrastructure-strategy) (15-20%) 
+1. [Determine Workload Requirements](#1-determine-workload-requirements) (10-15%) 
+2. [Design for Identity and Security](#2-design-for-identity-and-security) (20-25%)
+3. [Design a Data Platform Solution](#3-design-a-data-platform-solution) (15-20%) 
+4. [Design a Business Continuity Strategy](#4-design-a-business-continuity-strategy) (15-20%) 
+5. [Design for Deployment, Migration, and Integration](#5-design-for-deployment-migration-and-integration) (10-15%)
+6. [Design an Infrastructure Strategy](#6-design-an-infrastructure-strategy) (15-20%) 
 
 ## 1. Determine Workload Requirements
 This domain carries a weight of 10-15% and is divided in the following objectives. It will take you about **12 hours** to go through these courses. 
