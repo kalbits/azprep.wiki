@@ -1,6 +1,6 @@
 # How to prepare for the Microsoft Exam AZ-301 with Pluralsight courses
 
-Use this handy guide to prepare for the [Microsoft AZ-301 exam: Microsoft Azure Architect Design](https://www.microsoft.com/en-us/learning/exam-az-301.aspx) with [Pluralsight courses](http://www.pluralsight.com). This article maps each exam objective to a Pluralsight course. It will take you about **52 hours** to go through all these courses.
+Use this handy guide to prepare for the [Microsoft AZ-301 exam: Microsoft Azure Architect Design](https://www.microsoft.com/en-us/learning/exam-az-301.aspx) with [Pluralsight courses](http://www.pluralsight.com). This article maps each exam objective to a Pluralsight course. It will take you about **55 hours** to go through all these courses.
 
 The exam is divided in the following high-level domains:
 1. [Determine Workload Requirements](#determine-workload-requirements) (10-15%) 
@@ -57,13 +57,13 @@ This domain carries a weight of 15-20% and is divided in the following objective
 
 
 ## 5. Design for Deployment, Migration, and Integration 
-This domain carries a weight of 10-15% and is divided in the following objectives. It will take you about **3 hours** to go through these courses. 
+This domain carries a weight of 10-15% and is divided in the following objectives. It will take you about **6 hours** to go through these courses. 
 
 |Id |Exam Objective| Pluralsight Course | Course length |
 |--| ----------- | ----------- |---------------|
 |5.1|Design Deployments  |[Designing Deployments in Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-deployments-designing)|1h 25m|
 |5.2|Design Migrations  |[Designing Migrations for Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-migrations-designing)|1h 27m|
-|5.3|Design an API Integration Strategy  |||
+|5.3|Design an API Integration Strategy  |[Designing an API Management Strategy for Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-api-management-strategy-designing)|2h 34m|
 
 ## 6. Design an Infrastructure Strategy 
 This domain carries a weight of 15-20% and is divided in the following objectives. It will take you about **12 hours** to go through these courses. 
