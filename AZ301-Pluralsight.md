@@ -13,7 +13,7 @@ The exam is divided in the following high-level domains:
 ## 1. Determine Workload Requirements
 This domain carries a weight of 10-15% and is divided in the following objectives. It will take you about **12 hours** to go through these courses. 
 
-| Id | Exam Objective| PluralSight Course | Course length |
+| Id | Exam Objective| Pluralsight Course | Course length |
 |--| ----------- | ----------- |---------------|
 |1.1|Gather Information and Requirements|[Gathering Information About Existing Enterprise Architecture in Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-enterprise-architecture-information-gathering)|1h 22m|
 |1.1|Gather Information and Requirements|[Gathering Non-functional Requirements for Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-non-functional-requirements-gathering)|1h 2m |
@@ -25,7 +25,7 @@ This domain carries a weight of 10-15% and is divided in the following objective
 ## 2. Design for Identity and Security
 This domain carries a weight of 20-25% and is divided in the following objectives. It will take you about **13 hours** to go through these courses. 
 
-| Id | Exam Objective| PluralSight Course | Course length |
+| Id | Exam Objective| Pluralsight Course | Course length |
 |--| ----------- | ----------- |---------------|
 |2.1|Design Identity Management |[Design Identity Management in Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-identity-management-design)|2h 40m|
 |2.2|Design Authentication |[Design Authentication for Microsoft Azure](https://app.pluralsight.com/library/courses/microsoft-azure-authentication-design)|2h 55m|
